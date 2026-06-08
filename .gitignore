@@ -1,0 +1,8 @@
+docker-output/
+node_modules/
+dist-client/
+dist-server/
+data/
+.env
+coverage/
+.vite/

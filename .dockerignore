@@ -1,0 +1,11 @@
+node_modules
+dist-client
+dist-server
+docker-output
+data
+.env
+.git
+.vscode
+dev-server.log
+dev-server.err.log
+*.tar

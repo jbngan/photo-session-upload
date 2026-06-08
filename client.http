@@ -1,0 +1,18 @@
+@baseUrl = http://localhost:3000
+@sessionId = test-session-123
+@apiKey = replace-with-api-key-secret
+
+### Get uploaded URLs for a session
+GET {{baseUrl}}/api/session/{{sessionId}}
+X-API-Key: {{apiKey}}
+
+### Keep selected uploaded URLs and finalize the session
+POST {{baseUrl}}/api/session/{{sessionId}}/keep
+Content-Type: application/json
+X-API-Key: {{apiKey}}
+
+{
+  "keep_urls": [
+    "https://cdn.example.com/sessions/test-session-123/example.jpg"
+  ]
+}
